@@ -1,0 +1,14 @@
+# 機敏資料 + 個人資料：絕對不進 git
+bundle/*
+!bundle/.gitkeep
+
+# 舊版相容：先前的目錄名稱
+sensitive/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Backup
+*.backup
+*.bak.local
